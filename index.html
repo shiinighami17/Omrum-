@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى عوااوش 👑🌙</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Arial", sans-serif;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+    background: radial-gradient(circle at bottom, #020111 0%, #000000 80%);
+}
+
+/* النجوم */
+.stars {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url("https://www.transparenttextures.com/patterns/stardust.png");
+    animation: moveStars 60s linear infinite;
+}
+
+@keyframes moveStars {
+    from {background-position: 0 0;}
+    to {background-position: 10000px 5000px;}
+}
+
+/* القمر النابض */
+.moon {
+    position: absolute;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 220px;
+    height: 220px;
+    background: radial-gradient(circle, #fff 40%, #ddd 60%, #bbb 100%);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #000;
+    text-shadow: 0 0 15px rgba(255,255,255,0.9);
+    animation: pulse 2s infinite;
+}
+
+/* نبض القمر */
+@keyframes pulse {
+    0% {
+        transform: translateX(-50%) scale(1);
+        box-shadow: 0 0 40px 15px rgba(255,255,255,0.6);
+    }
+    50% {
+        transform: translateX(-50%) scale(1.1);
+        box-shadow: 0 0 100px 40px rgba(255,255,255,1);
+    }
+    100% {
+        transform: translateX(-50%) scale(1);
+        box-shadow: 0 0 40px 15px rgba(255,255,255,0.6);
+    }
+}
+
+/* التاج */
+.crown {
+    font-size: 40px;
+    margin-bottom: -10px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px gold; }
+    to { text-shadow: 0 0 25px orange; }
+}
+
+h1 {
+    margin-top: 350px;
+    font-size: 38px;
+}
+
+#counter {
+    margin-top: 20px;
+    font-size: 18px;
+    background: rgba(255,255,255,0.15);
+    display: inline-block;
+    padding: 15px 25px;
+    border-radius: 20px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    margin-top: 15px;
+    text-align: center;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: black;
+    cursor: pointer;
+}
+
+#secretMessage {
+    display: none;
+    margin-top: 20px;
+    font-size: 22px;
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="stars"></div>
+
+<div class="moon">
+    <div class="crown">👑</div>
+    عوااوش
+</div>
+
+<h1>هي القمر الذي ينبض في قلبي ❤️🌙</h1>
+
+<div id="counter"></div>
+
+<p>رسالة سرّية 🔐</p>
+<input type="password" id="password" placeholder="كلمة السر">
+<br>
+<button onclick="checkPassword()">فتح الرسالة 💌</button>
+
+<div id="secretMessage"></div>
+
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const startDate = new Date("2025-10-15T00:00:00");
+
+function updateCounter() {
+    const now = new Date();
+    const diff = now - startDate;
+    const days = Math.floor(diff / (1000*60*60*24));
+    const hours = Math.floor((diff / (1000*60*60)) % 24);
+    const minutes = Math.floor((diff / (1000*60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+
+    document.getElementById("counter").innerHTML =
+        `منذ 15/10/2025 ❤️<br>${da
